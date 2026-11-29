@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .glass-card {
+    @apply bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border border-slate-200/80 dark:border-sky-400/20 shadow-glass;
+  }
+  .brand-grad {
+    background: linear-gradient(135deg, #0284c7 0%, #06b6d4 52%, #10b981 100%);
+  }
+  .brand-text-grad {
+    background: linear-gradient(135deg, #0284c7 0%, #06b6d4 50%, #10b981 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
